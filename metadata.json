@@ -1,0 +1,6 @@
+{
+  "name": "The Last Shift",
+  "description": "A self-contained 2D top-down psychological horror game set inside an abandoned underground hospital wing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
