@@ -3344,7 +3344,7 @@ Find it if you want to leave knowing the truth.`
         const flick = Math.sin(timeNow * 17 + el.seed) * Math.sin(timeNow * 4.3 + el.seed * 2);
         const alpha = el.exitBeacon && state.powerRestored
           ? 0.72
-          : Math.max(0.05, el.base + (flick > 0.7 ? -el.flick : flick * el.flick * 0.4));
+          : Math.max(0.05, Math.min(1, el.base + (flick > 0.7 ? -el.flicker : flick * el.flicker * 0.4)));
         const g = lctx.createRadialGradient(el.x, el.y, 12, el.x, el.y, el.r * (el.exitBeacon && state.powerRestored ? 1.55 : 1));
         g.addColorStop(0, `rgba(0,0,0,${alpha})`);
         g.addColorStop(1, 'rgba(0,0,0,0)');
